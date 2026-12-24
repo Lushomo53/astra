@@ -1,6 +1,6 @@
-// The fifth design: butter yellow and green, two-leaf logo, shopping home page.
+// The fifth design: butter yellow and green, leaf S logo, shopping home page.
 // assets/index-*.js imports this file. See brand/README.md.
-import { name, word } from "./name.js";
+import { mark, name, word } from "./identity.js";
 
 export { name };
 
@@ -9,7 +9,7 @@ export const oldNames = ["Taylo", "Kambara"];
 
 export const logo = {
   word,
-  mark: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill-rule="evenodd" d="M6 9Q40 9 45 44Q6 44 6 9ZM94 9Q60 9 55 44Q94 44 94 9ZM6 52H61Q61 95 38 95V72Q6 72 6 52ZM73 52H94V73H73Z"/></svg>',
+  mark,
   bg: "#ffeb8b",
   ink: "#213b29",
 };
@@ -17,19 +17,19 @@ export const logo = {
 // Text for the Identity page, the 3D page and the gallery.
 export const story = {
   title: "What goes with this?",
-  say: "toon · SAH · loo",
+  say: "sah · LAH · ooz",
   motion: "Turn",
   hardware: "Enamel clasp",
   promise: "Many small finds. One look.",
   idea: "Many small finds. One look.",
-  origin: `${name} is a stand-in name while the team decides. It joins nsalu, cloth in Nyanja, with tu-, a Bemba prefix for small things. Read together, it suggests little pieces of cloth. Nyanja and Bemba speakers still need to say whether it sounds natural.`,
+  origin: `${name} is a stand-in name while the team decides. It starts from salaula, the name Zambians use for secondhand clothes, and ends on a Z. The marketplace is for new pieces too.`,
   story:
     "The trousers came from a Woodlands shop. The shirt belonged to your brother. The bag is the one thing you bought today. Each piece came from somewhere different, and together they are your look.",
-  symbol: "Two leaves over a T",
-  form: "Two leaves meet above a modular T, like two pieces that turn out to match. The small square finishes the shape. Use it in one colour, on a plain background.",
+  symbol: "Three leaves make an S",
+  form: "Three leaves stack into an S, one for each piece of a look. This is a stand-in while the team chooses between three drawings. Use it in one colour, on a plain background.",
   studies: [
-    "M6 9Q40 9 45 44Q6 44 6 9ZM94 9Q60 9 55 44Q94 44 94 9Z",
-    "M6 52H61Q61 95 38 95V72Q6 72 6 52ZM73 52H94V73H73Z",
+    "M9 32.5Q9 7 41 7H91Q91 32.5 59 32.5Z",
+    "M9 32.5Q9 7 41 7H91Q91 32.5 59 32.5ZM9 37.5H59Q91 37.5 91 62.5H41Q9 62.5 9 37.5Z",
   ],
   palette: [
     ["Butter yellow", "The main colour. Use it for large areas and behind the logo."],
