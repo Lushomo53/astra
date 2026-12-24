@@ -372,11 +372,18 @@
   }
 }
 
-/* Keeps the name clear of the hanging tag on the Identity cover. */
-.brand4 .book .signature svg + svg {
-  margin-inline: 8% auto;
-  width: 56%;
+/* Salis's home page sticker is also called .stamp, and its rules in the main
+   stylesheet reach the logo studies here. This puts the studies back. */
+.brand4 .drafts .stamp {
+  aspect-ratio: auto;
+  background: #efede7;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  position: static;
+  rotate: none;
+  width: auto;
 }
-.brand4 .book .signature svg:first-child {
-  margin-inline: 8% auto;
+.brand4 .drafts .stamp:last-child {
+  background: var(--butter);
 }
