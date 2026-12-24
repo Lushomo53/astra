@@ -1,0 +1,382 @@
+/* The fifth design's look. Loaded after the site's main stylesheet. */
+.brand4 {
+  --butter: #ffeb8b;
+  --leaf: #213b29;
+  --canvas: #fffdf4;
+}
+.brand4 .app {
+  background: var(--canvas);
+}
+.brand4 nav {
+  background: var(--butter);
+  color: var(--leaf);
+}
+.finds {
+  background: var(--canvas);
+  color: var(--leaf);
+  font-family: Manrope Variable, sans-serif;
+}
+.brand4 .app .finds :is(h1, h2) {
+  font: 750 clamp(28px, 3.4cqw, 54px)/1.04 Manrope Variable, sans-serif;
+  letter-spacing: -0.055em;
+  margin: 0;
+}
+.finds small {
+  font: 700 clamp(12px, 1cqw, 16px) Manrope Variable, sans-serif;
+}
+
+/* First screen */
+.finds-hero {
+  background: var(--butter);
+  display: grid;
+  grid-template-columns: 50% 50%;
+  min-height: min(620px, 52cqw);
+}
+.finds-pitch {
+  align-self: center;
+  padding: 4cqw 0 4cqw 5cqw;
+}
+.brand4 .app .finds h1 {
+  font-size: clamp(40px, 6.7cqw, 108px);
+  line-height: 0.98;
+  margin: 2cqw 0 3.6cqw;
+  text-wrap: balance;
+}
+.finds h1 span {
+  display: inline-block;
+  position: relative;
+}
+.finds h1 span svg {
+  bottom: -0.17em;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+.finds-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.brand4 .view .finds :is(.finds-actions, .finds-rail, .bale-actions) > button {
+  background: var(--leaf);
+  border: 1.5px solid var(--leaf);
+  border-radius: 18px;
+  color: var(--butter);
+  font-size: clamp(14px, 1.15cqw, 19px);
+  font-weight: 750;
+  min-height: 48px;
+  padding: 0.8em 1.4em;
+}
+.brand4 .view .finds :is(.finds-actions, .bale-actions) > button:last-child {
+  background: transparent;
+  color: var(--leaf);
+}
+.brand4 .view .finds :is(.finds-actions, .finds-rail, .bale-actions) > button:hover:enabled {
+  background: var(--canvas);
+  color: var(--leaf);
+  opacity: 1;
+}
+.finds-photo {
+  position: relative;
+}
+.finds-arch {
+  border-radius: 50% 50% 0 0 / 46% 46% 0 0;
+  inset: 3% 16% 0 14%;
+  overflow: hidden;
+  position: absolute;
+}
+.finds-arch img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0;
+  width: 100%;
+}
+.finds-photo > [class^="pin-"] {
+  position: absolute;
+}
+.brand4 .view .finds-photo button {
+  background: var(--leaf);
+  border: 1px solid #fff9;
+  border-radius: 4em;
+  color: #fff;
+  font: 750 clamp(14px, 1.1cqw, 19px) Manrope Variable, sans-serif;
+  gap: 0.5em;
+  min-height: 44px;
+  padding: 0.3em 0.95em 0.3em 0.35em;
+}
+.brand4 .view .finds-photo button:is(:hover, :focus-visible) {
+  background: var(--butter);
+  color: var(--leaf);
+  opacity: 1;
+}
+.finds-photo button i {
+  aspect-ratio: 1;
+  background: var(--butter);
+  border-radius: 50%;
+  color: var(--leaf);
+  display: grid;
+  font: 600 1.4em/1 Manrope Variable, sans-serif;
+  place-items: center;
+  width: 1.4em;
+}
+.pin-jacket {
+  left: 62%;
+  top: 38%;
+}
+.pin-trousers {
+  left: 56%;
+  top: 74%;
+}
+.pin-bag {
+  left: 14%;
+  top: 82%;
+}
+
+/* Finds and filters */
+.finds-rail {
+  padding: 0 5cqw 1cqw;
+}
+.finds-heading {
+  align-items: center;
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+  margin: 2.5cqw 0 1.5cqw;
+}
+.brand4 .view .finds .dig-filters button {
+  background: transparent;
+  border: 1px solid #213b2955;
+  border-radius: 60px;
+  color: var(--leaf);
+  font: 700 clamp(13px, 1cqw, 18px) Manrope Variable, sans-serif;
+  min-height: 44px;
+  padding: 0.6em 1.2em;
+  white-space: nowrap;
+}
+.brand4 .view .finds .dig-filters button:is([aria-pressed="true"], :hover) {
+  background: var(--leaf);
+  color: var(--butter);
+  opacity: 1;
+}
+.brand4 .view .finds .finds-rail > button {
+  margin: 3cqw auto;
+}
+
+/* On the line */
+.brand4 .finds .finds-line {
+  background: #fff4c4;
+  color: var(--leaf);
+}
+.finds .rope path {
+  stroke: var(--leaf);
+}
+.brand4 .view .finds .bale-items > button {
+  aspect-ratio: 1;
+  background: none;
+  left: 3%;
+  padding: 0;
+  position: absolute;
+  rotate: -7deg;
+  top: 4%;
+  transform-origin: 50% 11%;
+  width: 26%;
+}
+.brand4 .view .finds .bale-items > button:nth-of-type(2) {
+  left: 26%;
+  rotate: 4deg;
+  top: 18%;
+}
+.brand4 .view .finds .bale-items > button:nth-of-type(3) {
+  left: 51%;
+  rotate: -5deg;
+  top: 18%;
+  width: 22%;
+}
+.brand4 .view .finds .bale-items > button:nth-of-type(4) {
+  left: 73%;
+  rotate: 8deg;
+  top: 5%;
+  width: 23%;
+}
+.finds .bale-items strong {
+  background: var(--butter);
+  border: 0;
+  border-radius: 8px;
+  box-shadow: none;
+  color: var(--leaf);
+  font: 800 clamp(14px, 1.6cqw, 26px)/1 Manrope Variable, sans-serif;
+  padding: 0.35em 0.6em;
+}
+.brand4 .view .finds .pins button {
+  aspect-ratio: 1;
+  background: #fffdf4de;
+  border: 1.5px dashed var(--leaf);
+  border-radius: 50%;
+  color: var(--leaf);
+  left: 16%;
+  padding: 0;
+  position: absolute;
+  top: 12%;
+  translate: -50% -50%;
+  width: clamp(44px, 4.2cqw, 80px);
+  z-index: 3;
+}
+.brand4 .view .finds .pins button:nth-child(2) {
+  left: 39%;
+  top: 24%;
+}
+.brand4 .view .finds .pins button:nth-child(3) {
+  left: 62%;
+  top: 24%;
+}
+.brand4 .view .finds .pins button:nth-child(4) {
+  left: 85%;
+  top: 13%;
+}
+.brand4 .view .finds .pins button[aria-pressed="true"] {
+  background: var(--butter);
+  border-style: solid;
+}
+.finds .pins button span {
+  background: var(--leaf);
+  font-size: 12px;
+}
+
+/* Shops */
+.finds-shops {
+  padding: 4cqw 5cqw 3cqw;
+}
+.finds-shops > div {
+  display: grid;
+  gap: 1.2cqw;
+  grid-template-columns: repeat(5, 1fr);
+  margin-top: 2.4cqw;
+}
+.brand4 .view .finds-shops button {
+  background: var(--butter);
+  border-radius: 18px;
+  color: var(--leaf);
+  display: block;
+  min-width: 0;
+  padding: 1.4cqw;
+  text-align: left;
+}
+.brand4 .view .finds-shops button:nth-child(2n) {
+  background: #e3ead2;
+}
+.finds-shops span {
+  align-items: center;
+  display: flex;
+  font-size: clamp(12px, 1cqw, 16px);
+  justify-content: space-between;
+}
+.finds-shops b {
+  display: block;
+  font: 750 clamp(18px, 1.8cqw, 30px)/1.1 Manrope Variable, sans-serif;
+  letter-spacing: -0.04em;
+  margin: 0.5em 0;
+  overflow-wrap: anywhere;
+}
+.finds-shops img {
+  aspect-ratio: 1;
+  display: block;
+  mix-blend-mode: multiply;
+  object-fit: contain;
+  width: 100%;
+}
+.finds footer {
+  border-top: 1px solid #213b2933;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 13px;
+  gap: 12px 20px;
+  height: auto;
+  margin: 0 5cqw;
+  padding: 24px 0;
+}
+.brand4 .finds footer span {
+  display: block;
+  position: static;
+  transform: none;
+  margin-right: auto;
+}
+
+@container (width <= 900px) {
+  .finds-heading {
+    align-items: start;
+    flex-direction: column;
+    margin: 24px 0 16px;
+  }
+  .finds .dig-filters {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
+@container (width <= 700px) {
+  .finds-hero {
+    display: flex;
+    flex-direction: column-reverse;
+    min-height: 0;
+  }
+  .finds-photo {
+    height: 88cqw;
+  }
+  .finds-arch {
+    inset: 8px 13% 0;
+  }
+  .finds-pitch {
+    align-self: stretch;
+    padding: 20px 5cqw 26px;
+  }
+  .brand4 .app .finds h1 {
+    font-size: 12.4cqw;
+    margin: 10px 0 24px;
+  }
+  .brand4 .view .finds .finds-actions > button {
+    flex: 1 1 auto;
+  }
+  .brand4 .view .finds .finds-rail > button {
+    margin: 26px auto;
+  }
+  .finds .bale-items {
+    margin-bottom: 9cqw;
+  }
+  .finds-shops {
+    padding-top: 32px;
+  }
+  .finds-shops > div {
+    display: flex;
+    gap: 12px;
+    margin: 16px -5cqw 0;
+    overflow-x: auto;
+    padding: 0 5cqw 8px;
+    scroll-padding-left: 5cqw;
+    scroll-snap-type: x mandatory;
+  }
+  .brand4 .view .finds-shops button {
+    flex: 0 0 42cqw;
+    padding: 14px;
+    scroll-snap-align: start;
+  }
+}
+/* Phones show the name in the header, where the main stylesheet shows only the symbol. */
+@container (width >= 355px) and (width <= 660px) {
+  .brand4 nav a:first-child svg:first-child {
+    width: 22px;
+  }
+  .brand4 nav a:first-child svg:last-child {
+    display: block;
+    height: auto;
+    width: 17cqw;
+  }
+}
+
+/* Keeps the name clear of the hanging tag on the Identity cover. */
+.brand4 .book .signature svg + svg {
+  margin-inline: 8% auto;
+  width: 56%;
+}
+.brand4 .book .signature svg:first-child {
+  margin-inline: 8% auto;
+}
